@@ -210,7 +210,10 @@
                     auswahl: { lernziel_id: "", zwischenziel_id: "" }, 
                     nachtrag: leererNachtrag(),
                     nachtragFehler: "",
-                    pausiertSeit: null,                    fehler: "",
+                    pausiertSeit: null,
+                    // Fehlerbehebung! Uhr läuft weiter.
+                    jetzt: Date.now(),
+                    fehler: "",
                     rueckmeldung: "",
                 };
             },
